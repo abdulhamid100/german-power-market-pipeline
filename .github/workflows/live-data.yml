@@ -18,3 +18,5 @@ jobs:
       - run: python -m pipeline.extract --live 14
       - run: python -m pipeline.load
       - run: cd dbt && dbt build --profiles-dir .
+        env:
+          GAP_SEVERITY: warn  # SMARD sometimes publishes late, that is not an error of the pipeline

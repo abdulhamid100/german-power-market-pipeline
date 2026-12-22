@@ -1,3 +1,4 @@
+{{ config(severity=env_var('GAP_SEVERITY', 'error')) }}
 -- A full local day has 24 hours, 23 when the clock goes forward and 25 when it goes back.
 -- The first and last day of the data may be incomplete.
 select date_key, hours

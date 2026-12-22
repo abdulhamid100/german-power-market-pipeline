@@ -67,7 +67,7 @@ make install   # Python 3.12
 make all       # download, load, dbt build, tests, report (about a minute)
 ```
 
-`python -m pipeline.extract --live 14` adds the last 14 days from the SMARD API. A weekly [workflow](.github/workflows/live-data.yml) runs all dbt tests on that live data.
+`python -m pipeline.extract --live 14` adds the last 14 days from the SMARD API. A weekly [workflow](.github/workflows/live-data.yml) runs all dbt tests on that live data. A gap is only a warning there, because SMARD sometimes publishes late: on 22 December 2026 all prices of 19 December were still missing.
 
 ## Limits
 
