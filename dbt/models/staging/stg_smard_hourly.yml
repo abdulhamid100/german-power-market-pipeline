@@ -1,0 +1,20 @@
+version: 2
+models:
+  - name: stg_smard_hourly
+    description: One row per hour, wind onshore and offshore added up, local time added
+    columns:
+      - name: ts_utc
+        data_tests: [unique, not_null]
+      - name: hour_local
+        data_tests:
+          - in_range: {arguments: {min_value: 0, max_value: 23}}
+      - name: price_eur_mwh
+        description: Day-ahead price of the bidding zone Germany/Luxembourg
+        data_tests:
+          - not_null
+          # -500 is the lower technical limit of the auction, 4000 the highest limit in this period
+          - in_range: {arguments: {min_value: -500, max_value: 4000}}
+      - name: solar_mwh
+        data_tests:
+          - not_null
+          - in_range: {arguments: {min_value: 0, max_value: 100000}}

@@ -1,0 +1,9 @@
+version: 2
+sources:
+  - name: raw
+    description: Hourly data from Bundesnetzagentur | SMARD.de (CC BY 4.0), loaded by pipeline/load.py
+    tables:
+      - name: smard_hourly
+        columns:
+          - name: ts_utc
+            data_tests: [unique, not_null]

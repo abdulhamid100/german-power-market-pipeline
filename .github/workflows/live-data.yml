@@ -1,0 +1,20 @@
+name: Live data
+# Once a week: load the last 14 days from the SMARD API and run every dbt test on them.
+on:
+  schedule:
+    - cron: "17 5 * * 1"
+  workflow_dispatch:
+
+jobs:
+  live:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+      - run: make install
+      - run: python -m pipeline.extract --live 14
+      - run: python -m pipeline.load
+      - run: cd dbt && dbt build --profiles-dir .

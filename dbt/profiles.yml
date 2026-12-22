@@ -1,0 +1,9 @@
+power_market:
+  target: dev
+  outputs:
+    dev:
+      type: duckdb
+      path: "{{ env_var('POWER_DB', '../data/power_market.duckdb') }}"
+      threads: 4
+      settings:
+        TimeZone: "UTC"

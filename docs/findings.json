@@ -1,0 +1,77 @@
+{
+  "hours": 68611,
+  "first_hour_utc": "2018-12-31 23:00:00+00:00",
+  "last_hour_utc": "2026-10-29 17:00:00+00:00",
+  "years": {
+    "2019": {
+      "avg_price": 37.7,
+      "solar_capture_rate": 0.927,
+      "wind_capture_rate": 0.871,
+      "negative_hours": 211,
+      "solar_share_at_negative_price": 0.032
+    },
+    "2020": {
+      "avg_price": 30.5,
+      "solar_capture_rate": 0.804,
+      "wind_capture_rate": 0.829,
+      "negative_hours": 298,
+      "solar_share_at_negative_price": 0.065
+    },
+    "2021": {
+      "avg_price": 96.8,
+      "solar_capture_rate": 0.779,
+      "wind_capture_rate": 0.859,
+      "negative_hours": 139,
+      "solar_share_at_negative_price": 0.042
+    },
+    "2022": {
+      "avg_price": 235.4,
+      "solar_capture_rate": 0.944,
+      "wind_capture_rate": 0.737,
+      "negative_hours": 69,
+      "solar_share_at_negative_price": 0.016
+    },
+    "2023": {
+      "avg_price": 95.2,
+      "solar_capture_rate": 0.758,
+      "wind_capture_rate": 0.839,
+      "negative_hours": 301,
+      "solar_share_at_negative_price": 0.083
+    },
+    "2024": {
+      "avg_price": 78.5,
+      "solar_capture_rate": 0.589,
+      "wind_capture_rate": 0.838,
+      "negative_hours": 457,
+      "solar_share_at_negative_price": 0.184
+    },
+    "2025": {
+      "avg_price": 89.3,
+      "solar_capture_rate": 0.516,
+      "wind_capture_rate": 0.884,
+      "negative_hours": 573,
+      "solar_share_at_negative_price": 0.241
+    },
+    "2026": {
+      "avg_price": 112.9,
+      "solar_capture_rate": 0.543,
+      "wind_capture_rate": 0.893,
+      "negative_hours": 462,
+      "solar_share_at_negative_price": 0.213
+    }
+  },
+  "longest_negative_period": {
+    "start_utc": "2023-12-24 00:00:00+00:00",
+    "hours": 36,
+    "lowest_price": -13.37
+  },
+  "negative_hour_share_since_2024": {
+    "weekday": 0.034,
+    "weekend": 0.126
+  },
+  "mean_abs_forecast_error_mwh": {
+    "load": 2070,
+    "wind": 1298,
+    "solar": 480
+  }
+}

@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="691.2" height="307.2" viewBox="0 0 518.4 230.4"><path d="M0 230.4h518.4V0H0z" style="fill:#fff"/>
+<path d="M36.9 188.6h470.7V25.9H36.9z" style="fill:#fff"/>
+<path d="M58.3 188.6h14.4v-4.2H58.3z" style="fill:#d98a00"/>
+<path d="M76.3 188.6h14.3v-7.8H76.3z" style="fill:#d98a00"/>
+<path d="M94.2 188.6h14.4v-8.4H94.2z" style="fill:#d98a00"/>
+<path d="M112.2 188.6h14.4v-10.8h-14.4z" style="fill:#d98a00"/>
+<path d="M130.2 188.6h14.4V176h-14.4z" style="fill:#d98a00"/>
+<path d="M148.2 188.6h14.4v-9h-14.4z" style="fill:#d98a00"/>
+<path d="M166.2 188.6h14.3v-6h-14.3z" style="fill:#d98a00"/>
+<path d="M184.1 188.6h14.4v-6h-14.4z" style="fill:#d98a00"/>
+<path d="M202.1 188.6h14.4v-9h-14.4z" style="fill:#d98a00"/>
+<path d="M220.1 188.6h14.4V167H220z" style="fill:#d98a00"/>
+<path d="M238 188.6h14.5v-52.2H238z" style="fill:#d98a00"/>
+<path d="M256 188.6h14.4V94.9h-14.3z" style="fill:#d98a00"/>
+<path d="M274 188.6h14.4v-131H274z" style="fill:#d98a00"/>
+<path d="M292 188.6h14.4v-155H292z" style="fill:#d98a00"/>
+<path d="M310 188.6h14.4V41.5H310z" style="fill:#d98a00"/>
+<path d="M328 188.6h14.4V70.3H328z" style="fill:#d98a00"/>
+<path d="M346 188.6h14.3v-75.7H346z" style="fill:#d98a00"/>
+<path d="M364 188.6h14.3v-22.8H364z" style="fill:#d98a00"/>
+<path d="M382 188.6h14.3v-3h-14.4z" style="fill:#d98a00"/>
+<path d="M435.9 188.6h14.3v-.6H436z" style="fill:#d98a00"/>
+<path d="M453.8 188.6h14.4v-.6h-14.4z" style="fill:#d98a00"/>
+<path d="M471.8 188.6h14.4v-.6h-14.4z" style="fill:#d98a00"/>
+<defs><path id="t0" d="M0 0v3.5" style="stroke:#000;stroke-width:.8"/>
+</defs>
+<use xlink:href="#t0" x="65.5" y="188.6" style="stroke:#000;stroke-width:.8"/>
+<text x="65.5" y="203.2" style="font-size:10px;font-family:sans-serif;text-anchor:middle">0</text>
+<use xlink:href="#t0" x="119.4" y="188.6" style="stroke:#000;stroke-width:.8"/>
+<text x="119.4" y="203.2" style="font-size:10px;font-family:sans-serif;text-anchor:middle">3</text>
+<use xlink:href="#t0" x="173.4" y="188.6" style="stroke:#000;stroke-width:.8"/>
+<text x="173.4" y="203.2" style="font-size:10px;font-family:sans-serif;text-anchor:middle">6</text>
+<use xlink:href="#t0" x="227.3" y="188.6" style="stroke:#000;stroke-width:.8"/>
+<text x="227.3" y="203.2" style="font-size:10px;font-family:sans-serif;text-anchor:middle">9</text>
+<use xlink:href="#t0" x="281.2" y="188.6" style="stroke:#000;stroke-width:.8"/>
+<text x="281.2" y="203.2" style="font-size:10px;font-family:sans-serif;text-anchor:middle">12</text>
+<use xlink:href="#t0" x="335.2" y="188.6" style="stroke:#000;stroke-width:.8"/>
+<text x="335.2" y="203.2" style="font-size:10px;font-family:sans-serif;text-anchor:middle">15</text>
+<use xlink:href="#t0" x="389.1" y="188.6" style="stroke:#000;stroke-width:.8"/>
+<text x="389.1" y="203.2" style="font-size:10px;font-family:sans-serif;text-anchor:middle">18</text>
+<use xlink:href="#t0" x="443.1" y="188.6" style="stroke:#000;stroke-width:.8"/>
+<text x="443.1" y="203.2" style="font-size:10px;font-family:sans-serif;text-anchor:middle">21</text>
+<text x="272.2" y="217.2" style="font-size:10px;font-family:sans-serif;text-anchor:middle">Hour (German local time)</text>
+<defs><path id="t1" d="M0 0h-3.5" style="stroke:#000;stroke-width:.8"/>
+</defs>
+<use xlink:href="#t1" x="36.9" y="188.6" style="stroke:#000;stroke-width:.8"/>
+<text x="29.9" y="192.4" style="font-size:10px;font-family:sans-serif;text-anchor:end">0</text>
+<use xlink:href="#t1" x="36.9" y="158.6" style="stroke:#000;stroke-width:.8"/>
+<text x="29.9" y="162.4" style="font-size:10px;font-family:sans-serif;text-anchor:end">50</text>
+<use xlink:href="#t1" x="36.9" y="128.5" style="stroke:#000;stroke-width:.8"/>
+<text x="29.9" y="132.3" style="font-size:10px;font-family:sans-serif;text-anchor:end">100</text>
+<use xlink:href="#t1" x="36.9" y="98.5" style="stroke:#000;stroke-width:.8"/>
+<text x="29.9" y="102.3" style="font-size:10px;font-family:sans-serif;text-anchor:end">150</text>
+<use xlink:href="#t1" x="36.9" y="68.5" style="stroke:#000;stroke-width:.8"/>
+<text x="29.9" y="72.3" style="font-size:10px;font-family:sans-serif;text-anchor:end">200</text>
+<use xlink:href="#t1" x="36.9" y="38.5" style="stroke:#000;stroke-width:.8"/>
+<text x="29.9" y="42.3" style="font-size:10px;font-family:sans-serif;text-anchor:end">250</text>
+<path d="M36.9 188.6V25.9" style="fill:none;stroke:#000;stroke-width:.8"/>
+<path d="M36.9 188.6h470.7" style="fill:none;stroke:#000;stroke-width:.8"/>
+<text x="36.9" y="19.9" style="font-size:12px;font-family:sans-serif">Hours with a negative price by time of day, since January 2024</text>
+</svg>

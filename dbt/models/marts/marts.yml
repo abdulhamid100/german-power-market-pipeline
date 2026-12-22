@@ -1,0 +1,31 @@
+version: 2
+models:
+  - name: dim_date
+    columns:
+      - name: date_key
+        data_tests: [unique, not_null]
+  - name: fct_power_hourly
+    description: Fact table, one row per hour
+    columns:
+      - name: ts_utc
+        data_tests: [unique, not_null]
+      - name: date_key
+        data_tests:
+          - not_null
+          - relationships: {arguments: {to: ref('dim_date'), field: date_key}}
+      - name: wind_solar_share
+        data_tests:
+          - in_range: {arguments: {min_value: 0, max_value: 2}}
+  - name: mart_daily_market
+    columns:
+      - name: date_key
+        data_tests: [unique, not_null]
+  - name: mart_capture_prices
+    description: Capture price and capture rate of solar and wind per year
+    columns:
+      - name: year
+        data_tests: [unique, not_null]
+  - name: mart_negative_price_periods
+    columns:
+      - name: start_utc
+        data_tests: [unique, not_null]
