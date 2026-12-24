@@ -82,4 +82,4 @@ Source: **Bundesnetzagentur | SMARD.de**, licence [CC BY 4.0](https://creativeco
 ---
 
 Md Abdul Hamid · [LinkedIn](https://www.linkedin.com/in/abdul--hamid) · Related project: [battery-dispatch-api](https://github.com/abdulhamid100/battery-dispatch-api)
-Built with the help of an AI coding assistant (Claude). Every number above is reproduced by `make all`.
+Every number above is reproduced by `make all`.
